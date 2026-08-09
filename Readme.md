@@ -24,7 +24,7 @@ An interactive Credit Card Analytics Dashboard developed using SQL and Power BI 
 
 ## 📷 Dashboard Preview
 
-![Credit Card Dashboard](dashboard_preview.png)
+![Credit Card Dashboard] (dashboard_Preview.png)
 
 ## 📈 Project Workflow
 
